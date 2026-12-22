@@ -1,41 +1,59 @@
-# IRONFRONT BASTION – HOLD THE LINE!
+# IRONFRONT BASTION — Tactical 3D Survival Shooter
 
-Welcome to **IRONFRONT BASTION**, an action-packed 3D military survival shooter where every battle tests your skills, strategy, and survival instincts. Enter a dangerous battlefield, take control of your operator, and defend your position against increasingly powerful waves of hostile enemies.
+**Hold the line. Survive the waves. Become the top operator.**
 
-Your mission is simple: survive as long as possible, eliminate enemy forces, and protect the bastion from being overrun. But don't expect the battlefield to be easy. With every new wave, enemies become more challenging, attacks become more intense, and survival requires better movement, accurate shooting, and smart use of your abilities.
+Ironfront Bastion is a browser-based 3D military survival shooter. Choose an operator, set your callsign, select a battlefield and combat mode, then fight through waves of hostile enemies using your rifle and special weapons.
 
-**CHOOSE YOUR DIFFICULTY**
+## Game modes
 
-Select one of three difficulty modes according to your experience:
+- **Classic Survival** — balanced enemy waves with grunts, runners and heavy enemies.
+- **Tank Assault** — armored tanks and heavy fireteams.
+- **Zombie Outbreak** — relentless close-range zombie hordes.
+- **Mixed Warfare** — a combined fight against zombies, tanks, runners and grunts.
 
-- **Easy:** Start with 150 HP and enjoy a more relaxed survival experience.
-- **Medium:** Start with 100 HP for balanced and challenging combat.
-- **Hard:** Start with 75 HP for an intense battlefield experience where every mistake matters.
+## Features
 
-**EXPLOSIVE COMBAT EXPERIENCE**
+- Operator username / callsign selection.
+- Multiple operator classes with different combat attributes.
+- Four battlefield maps: Bastion, Desert, Frozen and Toxic.
+- Three difficulty presets: Easy, Medium and Hard, plus custom HP.
+- Adjustable starting health and live maximum HP.
+- Configurable combat rules for enemy gunfire, melee attacks, boss waves, blasts and fire.
+- Rifle combat, grenades, Molotov cocktails and rockets.
+- Dash movement, radar, score, wave and elimination tracking.
+- Boss encounters every fifth wave.
+- Desktop keyboard/mouse controls and mobile-oriented touch controls.
+- Pause, resume, restart and redeploy options.
 
-Fight using your rifle and powerful special weapons. Throw grenades to eliminate groups of enemies, use Molotov cocktails to create dangerous areas of fire, and launch rockets for devastating explosive attacks. Use your dash ability to escape dangerous situations and reposition yourself during combat.
+## Getting started
 
-**SURVIVE THE ENEMY WAVES**
+1. Download or clone this repository.
+2. Open `index.html` in a modern browser.
+3. Enter an operator username, choose a mode, map and difficulty, then deploy.
 
-Face continuous waves of hostile forces and prepare for powerful boss encounters every fifth wave. Keep an eye on your health, track your eliminations, increase your score, and prove your ability to survive under pressure.
+No build step is required for the standalone HTML version.
 
-**GAME FEATURES**
+## Controls
 
-- Immersive 3D military battlefield.
-- Multiple selectable operators.
-- Three difficulty modes.
-- Endless enemy wave survival.
-- Special boss encounters.
-- Rifle shooting and explosive weapons.
-- Grenades, Molotov cocktails, and rockets.
-- Dash movement ability.
-- Health, score, and elimination tracking.
-- Customizable enemy attack settings.
-- Desktop and mobile-friendly controls.
+| Action | Keyboard / Mouse |
+|---|---|
+| Move | W, A, S, D or Arrow keys |
+| Aim | Mouse |
+| Fire | Click or Space |
+| Dash | Shift |
+| Grenade | Q |
+| Molotov | E |
+| Rocket | R |
+| Pause | P |
+| Sound | M |
 
-**ARE YOU READY FOR WAR?**
+On mobile, use the on-screen touch controls where available. Landscape orientation is recommended.
 
-Load your weapons, choose your operator, and step into the battlefield. Every wave brings a new challenge, and only the strongest survivors can hold the line.
+## Project
 
-**IRONFRONT BASTION – FIGHT HARD. SURVIVE LONGER. HOLD THE LINE!**
+- **Repository:** [yadavanshul1143-dot/Ironfront-Bastion](https://github.com/yadavanshul1143-dot/Ironfront-Bastion)
+- **Main game file:** `index.html`
+
+## License
+
+Add a license file to this repository if you intend to publish or distribute the project under a specific open-source license.
