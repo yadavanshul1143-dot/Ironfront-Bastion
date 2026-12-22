@@ -1,59 +1,100 @@
-# IRONFRONT BASTION — Tactical 3D Survival Shooter
+# 🎮 IRONFRONT BASTION
 
-**Hold the line. Survive the waves. Become the top operator.**
+### Tactical 3D Survival Shooter
 
-Ironfront Bastion is a browser-based 3D military survival shooter. Choose an operator, set your callsign, select a battlefield and combat mode, then fight through waves of hostile enemies using your rifle and special weapons.
+**IRONFRONT BASTION** is a browser-based 3D tactical survival shooter where players fight against waves of enemies across challenging battlefields. Choose your operator, select a game mode, customize your health, and survive intense combat missions.
 
-## Game modes
+## 🌙 Game Features
 
-- **Classic Survival** — balanced enemy waves with grunts, runners and heavy enemies.
-- **Tank Assault** — armored tanks and heavy fireteams.
-- **Zombie Outbreak** — relentless close-range zombie hordes.
-- **Mixed Warfare** — a combined fight against zombies, tanks, runners and grunts.
+- **3D Battlefield Environment** – Immersive military combat atmosphere.
+- **Night Environment** – Dark skies and atmospheric lighting.
+- **Realistic Buildings & Mountains** – Detailed battlefield surroundings.
+- **Multiple Game Modes:**
+  - Classic Survival
+  - Tank Assault
+  - Zombie Outbreak
+  - Mixed Warfare
+- **Multiple Maps:**
+  - Bastion Base
+  - Desert
+  - Frozen
+  - Toxic
+- **Difficulty Levels:** Easy, Medium, Hard and Custom HP.
+- **Multiple Weapons:** Rifle, Grenade, Molotov and Rocket Launcher.
+- **Camera Modes:** First Person, Third Person and Top View.
+- **Mouse Controls:** Aim and rotate the camera.
+- **Sound Effects:** Gunfire, explosions and battlefield audio.
+- **Combat Statistics:** HP, score, kills, waves and enemy tracking.
+- **Mobile Support:** Responsive controls for mobile devices.
 
-## Features
+## 🎯 Controls
 
-- Operator username / callsign selection.
-- Multiple operator classes with different combat attributes.
-- Four battlefield maps: Bastion, Desert, Frozen and Toxic.
-- Three difficulty presets: Easy, Medium and Hard, plus custom HP.
-- Adjustable starting health and live maximum HP.
-- Configurable combat rules for enemy gunfire, melee attacks, boss waves, blasts and fire.
-- Rifle combat, grenades, Molotov cocktails and rockets.
-- Dash movement, radar, score, wave and elimination tracking.
-- Boss encounters every fifth wave.
-- Desktop keyboard/mouse controls and mobile-oriented touch controls.
-- Pause, resume, restart and redeploy options.
+| Key                | Action                  |
+| ------------------ | ----------------------- |
+| W / A / S / D      | Movement                |
+| Mouse              | Aim and Camera Rotation |
+| Left Click / SPACE | Fire                    |
+| SHIFT              | Dash                    |
+| Q                  | Grenade                 |
+| E                  | Molotov                 |
+| R                  | Rocket                  |
+| P                  | Pause                   |
+| M                  | Mute Sound              |
 
-## Getting started
+## 🚀 How to Play
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser.
-3. Enter an operator username, choose a mode, map and difficulty, then deploy.
+1. Open the game in a modern web browser.
+2. Enter your operator username.
+3. Select your preferred game mode.
+4. Choose a battlefield and difficulty.
+5. Set your starting HP.
+6. Deploy and survive enemy waves.
+7. Defeat enemies, earn points and achieve the highest score.
 
-No build step is required for the standalone HTML version.
+## 🛠️ Technologies Used
 
-## Controls
+- HTML5
+- CSS3
+- JavaScript
+- Web-based 3D Graphics
+- Browser Audio API
 
-| Action | Keyboard / Mouse |
-|---|---|
-| Move | W, A, S, D or Arrow keys |
-| Aim | Mouse |
-| Fire | Click or Space |
-| Dash | Shift |
-| Grenade | Q |
-| Molotov | E |
-| Rocket | R |
-| Pause | P |
-| Sound | M |
+## 💻 Installation
 
-On mobile, use the on-screen touch controls where available. Landscape orientation is recommended.
+1. Clone this repository:
 
-## Project
+   `git clone YOUR_REPOSITORY_URL`
 
-- **Repository:** [yadavanshul1143-dot/Ironfront-Bastion](https://github.com/yadavanshul1143-dot/Ironfront-Bastion)
-- **Main game file:** `index.html`
+2. Open the project folder.
 
-## License
+3. Open `index.html` in your browser.
 
-Add a license file to this repository if you intend to publish or distribute the project under a specific open-source license.
+4. Start playing!
+
+## 🎮 Project Objective
+
+The objective of IRONFRONT BASTION is to create an engaging browser-based 3D survival shooter featuring immersive environments, multiple combat modes, customizable gameplay and interactive controls.
+
+## 🔮 Future Improvements
+
+- More realistic 3D environments.
+- Advanced enemy AI.
+- Multiplayer combat.
+- More weapons and vehicles.
+- Additional maps and missions.
+- Improved sound and visual effects.
+- Online leaderboards.
+
+## 👨‍💻 Developer
+
+**Anshul Yadav**
+
+Anuradha Joshi
+
+Cybersecurity Student | Game Development Enthusiast
+
+---
+
+**IRONFRONT BASTION — ENTER THE BATTLEFIELD. SURVIVE THE WAR.**
+
+⭐ If you like this project, don't forget to star the repository!
