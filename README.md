@@ -82,7 +82,7 @@ Features include:
 
 ## 📱 Mobile-Friendly Experience
 
-Ironfront-Bastion is designed to support both desktop and mobile gameplay. It includes touch-friendly controls, mobile camera interaction, landscape orientation support, and an installation option through Chrome on supported Android devices.
+Ironfront-Bastion is designed to support both desktop and mobile gameplay. It includes touch-friendly controls, mobile camera interaction,Anshulii landscape orientation support, and an installation option through Chrome on supported Android devices.
 
 ## 🕹️ Game Controls
 
