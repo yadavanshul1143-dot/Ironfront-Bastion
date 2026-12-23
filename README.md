@@ -1,100 +1,111 @@
-# 🎮 IRONFRONT BASTION
+# IRONFRONT-BASTION – Night Operations Edition 🎮
 
-### Tactical 3D Survival Shooter
+**Ironfront-Bastion** is an immersive 3D browser-based survival shooter designed to deliver an exciting military combat experience directly in your web browser. The game combines realistic battlefield environments, dynamic combat mechanics, multiple game modes, customizable player settings, and tactical features to create an engaging shooting experience on both desktop and mobile devices.
 
-**IRONFRONT BASTION** is a browser-based 3D tactical survival shooter where players fight against waves of enemies across challenging battlefields. Choose your operator, select a game mode, customize your health, and survive intense combat missions.
+The game puts players in the role of a battlefield operator whose mission is to survive enemy attacks, eliminate hostile forces, complete challenging waves, and achieve the highest possible score.
 
-## 🌙 Game Features
+## 🌙 Realistic Graphics & Battlefield Environment
 
-- **3D Battlefield Environment** – Immersive military combat atmosphere.
-- **Night Environment** – Dark skies and atmospheric lighting.
-- **Realistic Buildings & Mountains** – Detailed battlefield surroundings.
-- **Multiple Game Modes:**
-  - Classic Survival
-  - Tank Assault
-  - Zombie Outbreak
-  - Mixed Warfare
-- **Multiple Maps:**
-  - Bastion Base
-  - Desert
-  - Frozen
-  - Toxic
-- **Difficulty Levels:** Easy, Medium, Hard and Custom HP.
-- **Multiple Weapons:** Rifle, Grenade, Molotov and Rocket Launcher.
-- **Camera Modes:** First Person, Third Person and Top View.
-- **Mouse Controls:** Aim and rotate the camera.
-- **Sound Effects:** Gunfire, explosions and battlefield audio.
-- **Combat Statistics:** HP, score, kills, waves and enemy tracking.
-- **Mobile Support:** Responsive controls for mobile devices.
+Experience an enhanced 3D military environment featuring night operations, atmospheric lighting, detailed buildings, mountains, battlefield terrain, and improved visual effects. The upgraded graphics aim to provide a more immersive experience while maintaining smooth gameplay.
 
-## 🎯 Controls
+## ⚔️ Multiple Game Modes
 
-| Key                | Action                  |
-| ------------------ | ----------------------- |
-| W / A / S / D      | Movement                |
-| Mouse              | Aim and Camera Rotation |
-| Left Click / SPACE | Fire                    |
-| SHIFT              | Dash                    |
-| Q                  | Grenade                 |
-| E                  | Molotov                 |
-| R                  | Rocket                  |
-| P                  | Pause                   |
-| M                  | Mute Sound              |
+Choose your preferred combat experience:
 
-## 🚀 How to Play
+- **Classic Survival:** Fight against balanced enemy groups, including regular soldiers, fast runners, and heavy enemies.
+- **Tank Assault:** Face armored tanks and powerful enemy fireteams.
+- **Zombie Outbreak:** Survive relentless waves of aggressive zombies.
+- **Mixed Warfare:** Experience a combination of zombies, tanks, runners, and regular enemy soldiers.
 
-1. Open the game in a modern web browser.
-2. Enter your operator username.
-3. Select your preferred game mode.
-4. Choose a battlefield and difficulty.
-5. Set your starting HP.
-6. Deploy and survive enemy waves.
-7. Defeat enemies, earn points and achieve the highest score.
+## 🗺️ Multiple Battlefields
 
-## 🛠️ Technologies Used
+Explore different battlefield environments:
 
-- HTML5
-- CSS3
-- JavaScript
-- Web-based 3D Graphics
-- Browser Audio API
+- Bastion Base
+- Desert Battlefield
+- Frozen Battlefield
+- Toxic Battlefield
 
-## 💻 Installation
+Each environment offers a different visual atmosphere and combat setting.
 
-1. Clone this repository:
+## 🎯 Customizable Gameplay
 
-   `git clone YOUR_REPOSITORY_URL`
+Before deployment, players can customize their operator settings:
 
-2. Open the project folder.
+- Enter a unique operator username or callsign.
+- Select a preferred game mode.
+- Choose a battlefield map.
+- Select Easy, Medium, or Hard difficulty.
+- Set a custom starting HP level.
+- Adjust combat rules and enemy damage settings.
+- Select different operator classes.
 
-3. Open `index.html` in your browser.
+## 🔫 Weapons & Combat Features
 
-4. Start playing!
+The game includes multiple combat abilities and weapons:
 
-## 🎮 Project Objective
+- Rifle shooting mechanics.
+- Grenade attacks.
+- Molotov fire attacks.
+- Heavy rocket attacks.
+- Tactical dash movement.
+- Enemy damage and health systems.
+- Boss encounters and progressive enemy waves.
 
-The objective of IRONFRONT BASTION is to create an engaging browser-based 3D survival shooter featuring immersive environments, multiple combat modes, customizable gameplay and interactive controls.
+## 🎮 Camera & Controls
 
-## 🔮 Future Improvements
+Multiple camera perspectives provide different ways to experience the battlefield:
 
-- More realistic 3D environments.
-- Advanced enemy AI.
-- Multiplayer combat.
-- More weapons and vehicles.
-- Additional maps and missions.
-- Improved sound and visual effects.
-- Online leaderboards.
+- First-person camera.
+- Third-person camera.
+- Top-view camera.
+- 360-degree camera rotation.
+- Mouse-based aiming and camera movement.
+- Touch-based controls for mobile devices.
 
-## 👨‍💻 Developer
+## 📊 Tactical Dashboard & Statistics
 
-**Anshul Yadav**
+Monitor your battlefield performance using the integrated tactical dashboard.
 
-Anuradha Joshi
+Features include:
 
-Cybersecurity Student | Game Development Enthusiast
+- Live radar.
+- Health and shield monitoring.
+- Enemy and score tracking.
+- Wave progression.
+- Elimination counter.
+- Accuracy statistics.
+- Damage dealt and damage received.
+- Audio spectrum visualization.
+- FPS monitoring.
+- Local leaderboard and operator reports.
 
----
+## 📱 Mobile-Friendly Experience
 
-**IRONFRONT BASTION — ENTER THE BATTLEFIELD. SURVIVE THE WAR.**
+Ironfront-Bastion is designed to support both desktop and mobile gameplay. It includes touch-friendly controls, mobile camera interaction, landscape orientation support, and an installation option through Chrome on supported Android devices.
 
-⭐ If you like this project, don't forget to star the repository!
+## 🕹️ Game Controls
+
+- **W, A, S, D / Arrow Keys:** Move
+- **Mouse:** Aim and rotate camera
+- **Left Click / Space:** Fire
+- **Shift:** Dash
+- **Q:** Grenade
+- **E:** Molotov
+- **R:** Rocket
+- **G:** Open Graphs
+- **P:** Pause
+- **M:** Mute Sound
+
+## 🚀 Project Objective
+
+The objective of Ironfront-Bastion is to build an engaging browser-based 3D shooting game with customizable gameplay, tactical combat systems, improved graphics, and cross-device accessibility.
+
+This project demonstrates the use of modern web technologies, interactive game development, 3D rendering concepts, responsive interface design, and real-time gameplay mechanics.
+
+**Built for players who enjoy military survival, tactical combat, battlefield challenges, and action-packed gaming experiences.**
+
+LEARN. PLAY. SURVIVE. CONQUER.
+
+**Project: IRONFRONT-BASTION**
+**Edition: Night Operations**
